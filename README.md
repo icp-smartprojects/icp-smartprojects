@@ -1,8 +1,8 @@
-![ICP Smart Projects | Software Engineer | Web, Rust and ICP Blockchain](./header.svg)
+![ICP Smart Projects | Software Engineer | Web, Rust and ICP Blockchain](https://raw.githubusercontent.com/icp-smartprojects/icp-smartprojects/1d98792a35f942dc5c6ea65956b004c9179b79ac/header.svg)
 
 I build web interfaces with **JavaScript, React, and TypeScript**. I’m exploring how to use **Rust** to write canisters, the smart contracts that run on the **Internet Computer Protocol (ICP)** blockchain.
 
-![JavaScript, React, TypeScript, Rust and ICP Blockchain](./toolkit.svg)
+![JavaScript, React, TypeScript, Rust and ICP Blockchain](https://raw.githubusercontent.com/icp-smartprojects/icp-smartprojects/1d98792a35f942dc5c6ea65956b004c9179b79ac/toolkit.svg)
 
 ## Selected work
 
