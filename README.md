@@ -1,17 +1,17 @@
-![ICP Smart Projects — Software Developer](./header.svg)
+![ICP Smart Projects | Software Engineer | Backend, web, mobile and IoT](./header.svg)
 
-I build software for financial markets and the web. I’m especially interested in how systems handle live data, from a single price update to a sequence of events you can replay and inspect.
+I like working on both sides of an API. I build the interface people use, the service behind it, and the tools that help me understand what happened when something goes wrong.
+
+![My toolkit includes Python, Django, TypeScript, React, Next.js, MySQL, Docker and Nginx](./toolkit.svg)
 
 ## Selected work
 
-**[AUREXIS · Backend architecture](https://github.com/icp-smartprojects/docs/blob/main/AUREXIS_V7_BACKEND_ARCHITECTURE.md)**  
-Follow a price tick through the backend, see how services share observations, and explore how the system records events for replay.
+**[RCFI Technology ↗](https://github.com/icp-smartprojects/rcfi-technology-website)**  ·  Next.js, TypeScript, Tailwind CSS  
+A website for Reprodrive Center for Innovation. Explore the page components, color system, and build process for static hosting.
 
-**[RCFI Technology · Website](https://github.com/icp-smartprojects/rcfi-technology-website)**  
-This Next.js and TypeScript site presents Reprodrive Center for Innovation’s work in digital trust, governance, and business management.
+**[AUREXIS architecture notes ↗](https://github.com/icp-smartprojects/docs/blob/main/AUREXIS_V7_BACKEND_ARCHITECTURE.md)**  ·  Backend engineering  
+How do you reconstruct what a service did hours ago? These notes trace events across services and show how the backend stores and replays them.
 
-## Beyond the backend
+---
 
-I also build mobile applications and share beginner-friendly IoT tutorials. I’m exploring the Internet Computer (ICP) as a platform for connected devices.
-
-[Email me](mailto:icp.smartprojects@gmail.com) · [Browse my public repositories](https://github.com/icp-smartprojects?tab=repositories)
+**Get in touch**  ·  [icp.smartprojects@gmail.com](mailto:icp.smartprojects@gmail.com)  ·  [Browse repositories ↗](https://github.com/icp-smartprojects?tab=repositories)
