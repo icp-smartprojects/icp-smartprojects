@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="394" viewBox="0 0 1200 394">
 <title>ICP Smart Projects | Software Engineer</title>
 <defs>
-<radialGradient id="bg" cx=".76" cy=".5" r=".57"><stop stop-color="#104657"/><stop offset="1" stop-color="#09131f"/></radialGradient>
-<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#37e4ce"/><stop offset=".5" stop-color="#08768a"/><stop offset="1" stop-color="#132e58"/></linearGradient>
+<radialGradient id="bg" cx=".76" cy=".5" r=".57"><stop stop-color="#292958"/><stop offset="1" stop-color="#09131f"/></radialGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#163a66"/><stop offset=".5" stop-color="#101832"/><stop offset="1" stop-color="#462554"/></linearGradient>
 <linearGradient id="metal"><stop stop-color="#20365e"/><stop offset="1" stop-color="#091325"/></linearGradient>
 <pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 0L88 44M0 44L88 0" stroke="#66ece1" opacity=".12"/></pattern>
-</defs>
+<linearGradient id="ic"><stop stop-color="#48e6ff"/><stop offset=".25" stop-color="#8b85ff"/><stop offset=".53" stop-color="#ff5daa"/><stop offset=".8" stop-color="#ff8054"/><stop offset="1" stop-color="#ffcf45"/></linearGradient><linearGradient id="type"><stop stop-color="#56f4ec"/><stop offset=".52" stop-color="#79caff"/><stop offset="1" stop-color="#bd9aff"/></linearGradient></defs>
 <rect width="1200" height="394" rx="24" fill="url(#bg)"/>
 <rect x="616" width="584" height="394" rx="24" fill="url(#grid)"/>
 <g fill="none" stroke="#67e8df" stroke-width="2" opacity=".65">
@@ -30,12 +30,12 @@
 <path d="M-179 0L0 -90L179 0L0 90Z" fill="url(#glass)" stroke="#79ffeb" stroke-width="3"/>
 <path d="M-151 0L0 -76L151 0L0 76Z" stroke="#79ffeb" fill="none" opacity=".6"/>
 <circle cx="-145" cy="27" r="3.2" fill="#79ffeb"/><circle cx="-131" cy="34" r="3.2" fill="#79ffeb"/><circle cx="-117" cy="41" r="3.2" fill="#79ffeb"/><circle cx="-103" cy="48" r="3.2" fill="#79ffeb"/>
-<path d="M-45 -19L-85 1L-45 21M45 -19L85 1L45 21M22 -32L-22 32" stroke="#efffff" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<g transform="scale(1 .85)"><path d="M0 0C-20 -24 -32 -35 -49 -35A35 35 0 1 0 -49 35C-15 35 15 -35 49 -35A35 35 0 1 1 49 35C32 35 20 24 0 0Z" fill="none" stroke="url(#ic)" stroke-width="16"/></g></g>
 <circle cx="610" cy="350" r="6" fill="#ffb078"/><circle cx="680" cy="370" r="6" fill="#ffb078"/><circle cx="1140" cy="26" r="6" fill="#ffb078"/><circle cx="736" cy="23" r="6" fill="#ffb078"/><circle cx="1145" cy="280" r="6" fill="#ffb078"/>
 <g font-family="Arial,Helvetica,sans-serif" font-weight="700">
 <path d="M57 63l19 -10 19 10-19 10zM57 73l19 10 19-10M57 83l19 10 19-10" stroke="#6ff6df" fill="none" stroke-width="4"/>
 <text x="113" y="82" font-size="23" letter-spacing="4" fill="#c3d5e7">ICP SMART PROJECTS</text>
 <text x="51" y="194" font-size="104" letter-spacing="-5" fill="#f4f8ff">Software</text>
-<text x="51" y="290" font-size="104" letter-spacing="-5" fill="#6ff6df">Engineer<tspan fill="#ffb078">.</tspan></text>
-<text x="58" y="350" font-size="23" letter-spacing="1" fill="#b9cadc">Backend  ·  Web  ·  Mobile  ·  IoT</text>
+<text x="51" y="290" font-size="104" letter-spacing="-5" fill="url(#type)">Engineer<tspan fill="#ffb078">.</tspan></text>
+<text x="58" y="350" font-size="23" letter-spacing="1" fill="#b9cadc">Web  ·  Rust  ·  ICP Blockchain</text>
 </g></svg>
